@@ -20,7 +20,8 @@
 ![Redis](https://img.shields.io/badge/Redis-red?logo=redis&logoColor=white)
 
 ### Messaging
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-black?logo=apachekafka&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-333333?logoColor=white)
 
 ### Infra & Tools
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
